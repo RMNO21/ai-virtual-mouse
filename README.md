@@ -15,9 +15,12 @@
 ---
 
 
-<p align="center">
-  <img src="assets/gesture_pipeline.svg" alt="AI Virtual Mouse Gesture &amp; Filter Pipeline" width="92%" />
-</p>
+```mermaid
+flowchart LR
+    A[MediaPipe 3D Hands<br/>DirectShow 4.11] --> B[One-Euro Filter<br/>Jitter-Free Smoothing]
+    B --> C[Decoupled Gestures<br/>Pinch / Scroll / Drag]
+    C --> D[Win32 ctypes SendInput<br/>&lt;1ms Latency]
+```
 
 ## ⚡ Why AI Virtual Mouse?
 
