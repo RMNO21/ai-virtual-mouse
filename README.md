@@ -14,6 +14,11 @@
 
 ---
 
+
+<p align="center">
+  <img src="assets/gesture_pipeline.svg" alt="AI Virtual Mouse Gesture &amp; Filter Pipeline" width="92%" />
+</p>
+
 ## ⚡ Why AI Virtual Mouse?
 
 Most open-source virtual mice suffer from critical usability flaws:
